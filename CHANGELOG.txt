@@ -3,6 +3,13 @@ CHANGELOG
 Formato: Versionamento Semantico (SemVer)
 Ordem: Versoes mais recentes primeiro
 
+## 0.5.0 - 2026-11-27
+
+### Alterado
+- Mescladas no fork as correcoes de confiabilidade do original 2.5.0 (`fix/v2.5-reliability`). Onde conflitaram com o roteamento do `context_index.yml`, prevaleceu o carregamento index-first do fork.
+- Links de instalacao das skills companheiras research-dojo e calligraph-sensei agora apontam para `kshanxs/skill-dojo`, pois os links anteriores do fork retornavam 404.
+- README e FEATURES mantem a identidade do fork e a entrada do `context_index.yml`, com a formatacao do original. O comando "Write a back-cover blurb" voltou ao README.
+
 ## 0.4.0 - 2026-07-05
 
 ### Alterado

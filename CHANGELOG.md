@@ -2,6 +2,11 @@
 
 All notable changes to the `book-writer-light` skill will be documented in this file.
 
+## v0.5.0 — 2026-11-27
+- **Merge with original 2.5.0:** Merged the `fix/v2.5-reliability` fixes from the original into the fork. Where they conflicted with `context_index.yml` routing, the fork's index-first loading was kept.
+- **Companion skill links:** research-dojo and calligraph-sensei install links now point to `kshanxs/skill-dojo`, since the previous fork links returned 404.
+- **Docs:** README and FEATURES keep the fork's identity and `context_index.yml` entry, with the original's formatting. The back-cover blurb command is back in the README.
+
 ## v0.4.0 — 2026-07-05
 - **Fork Rename:** Renamed the Codex skill from `book-writer` to `book-writer-light`.
 - **Fork Documentation:** Documented that Book Writer Light is a fork of [kshanxs/book-writer-skill](https://github.com/kshanxs/book-writer-skill/) for projects that need the original workflow with leaner context loading.

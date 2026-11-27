@@ -2,7 +2,7 @@
 
 # book-writer-light — Features & Reference
 
-**v0.4** · *Context-light feature list, command reference, and skill architecture*
+**v0.5** · *Context-light feature list, command reference, and skill architecture*
 
 </div>
 

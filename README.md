@@ -6,7 +6,7 @@
 
 *Master-class fiction · Automated story memory · Book-level pacing · Lean context loading*
 
-[![Version](https://img.shields.io/badge/version-0.4.0-8957e5?style=flat-square)](./CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.5.0-8957e5?style=flat-square)](./CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-2ea043?style=flat-square)](./LICENSE)
 [![Docs](https://img.shields.io/badge/docs-usage_guide-f78166?style=flat-square)](./docs/USAGE.md)
 
